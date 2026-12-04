@@ -13,7 +13,7 @@ function GameObject(obj) {
     // Physics and movement properties
     this.canJump = false;
     this.jumpHeight = -25;
-    this.facing = 1; // 1 = right, -1 = left
+    this.facing = 1;
 
     if (obj !== undefined) {
         for (var value in obj) {

@@ -39,7 +39,6 @@ var bouncePad = new GameObject({
     y: platform1.y - platform1.height / 2 - 7.5,
     color: "#ff9900"
 });
-// -------------------------------
 
 // Goal
 var goal = new GameObject({ width: 24, height: 50, x: canvas.width - 50, y: 100, color: "#00ffff" });
@@ -86,7 +85,6 @@ function animate() {
         player.vy = -34;
         player.canJump = false;
     }
-    // ---------------------------
 
     // Apply friction and gravity
     player.vx *= fX;
@@ -151,7 +149,7 @@ function animate() {
     // Win message
     if (hasWon) {
         context.font = "30px Arial";
-        context.fillStyle = "black";
+        context.fillStyle = "bl";
         context.textAlign = "center";
         context.fillText("You Win!!!", canvas.width / 2, canvas.height / 2);
     }
