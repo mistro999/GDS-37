@@ -215,7 +215,7 @@ function animate() {
     wreckingBall.angle += 6;
 
     context.save();
-    context.strokeStyle = "#444444";
+    context.strokeStyle = "#373434";
     context.lineWidth = 2;
     context.beginPath();
     context.moveTo(wreckingAnchor.x, wreckingAnchor.y);
