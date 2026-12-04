@@ -68,6 +68,19 @@ function animate()
 	}
 	
 	bullet.move();
+
+	// Reset player if hit by the bullet OR if touching the canvas walls
+	if(player.hitTestObject(bullet) || player.hitTestObject(canvasTrigger) == false)
+	{
+		player.x = canvas.width / 2;
+		player.y = canvas.height / 2;
+		player.vx = 0;
+		player.vy = 0;
+		player.angle = 0;
+
+		bullet.x = turret.x;
+		bullet.y = turret.y;
+	}
 	
 	player.drawTriangle();
 	turret.drawTriangle();
